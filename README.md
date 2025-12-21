@@ -10,8 +10,8 @@ Running Gazebo in a Docker container.
 To run from a Debian host:
 
 ```sh
-docker build jazzy-gz:latest .
-sudo docker run -it --rm \
+docker build -t jazzy-gz:latest .
+docker run -it --rm \
   --net=host \
   --shm-size=2g \
   --ipc=host \
